@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Usado para remover toda margem e espaços que o HTML trás automatico */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* revisões nos textos pela pagina de forma genérica */
+
+body {
+    height: 100vh;
+    box-sizing: border-box;
+    background-color:gainsboro
+}
+
+pre,p,h1 {
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+
+strong{
+    font-family: "Montserrat", sans-serif;
+    border-radius: 0.2cm;
+    color: aliceblue;
+    font-size: 1rem;
+    border: 2px solid gray;
+    background-color: dimgrey;
+}
+
+
+/* Alterações feitas dentro da tabela de quantidade de itens */
+
+.tabelacentral {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    font-family: "Montserrat", sans-serif;
+    padding:  10px 29%;
+}
+
+
+th, td {
+    border: 1px solid gray;
+    padding:  4px 40px;
+    align-items: center;
+    text-align: center;
+}
+
+.tabelacentral__colunas__superiores {
+    background-color: darkgrey;
+}
+
+
+/* Seletor de marcas, leva a navegação para outra pagina */
+
+.botaomarcas {
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+}
+
+.botaomarcas__links{
+    font-family: "Montserrat", sans-serif;
+    margin-left: 200px;
+    margin-right: 200px;
+    background-color: black;
+    width: 280px;
+    text-align: center;
+    border-radius: 16px;
+    font-size: 24px;
+    padding: 20px 30px;
+    text-decoration: none;
+    color: aliceblue;
+
+}
+
+/* Link site das marcas */
+
+.linkmarcas {
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+}
+
+.linkmarcas__link {
+    font-family: "Montserrat", sans-serif;
+    margin-left: 200px;
+    margin-right: 200px;
+    width: 280px;
+    text-align: center;
+    font-size: 14px;
+    text-decoration: none;
+    color: blue;
+}
+
+/* rodape @criador da pagina */
+
+.linkdesenvolvedor {
+    display: flex;
+    text-align: center;
+    margin-top: 350px;
+}
+
+.linkdesenvolvedor__instagram {
+    
+    text-decoration: none;
+    color: black;
+}
